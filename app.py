@@ -1,3 +1,9 @@
+a=int(input("enter anumbner)
+if a%2==0:
+   print("it is an even number")
+else:
+   print("it is an odd number")
+
 a = 10
 if a % 2 == 0:
     print("It is an even number - version 2")
