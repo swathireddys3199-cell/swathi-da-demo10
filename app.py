@@ -1,3 +1,4 @@
+print"master"
 print("hello world"
 a=int(input("enter anumbner)
 if a%2==0:
